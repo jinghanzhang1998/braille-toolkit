@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "braille-toolkit"
+version = "0.1.0rc1"
+description = "Task-aware math and QA conversion to Unified English Braille"
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["braille", "UEB", "liblouis", "NLP", "evaluation"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Text Processing :: Linguistic",
+]
+
+[project.scripts]
+braille-toolkit = "braille_toolkit.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,9 @@
+name: braille-toolkit
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10,<3.14
+  - liblouis>=3.30
+  - pip
+  - pip:
+      - -e .
