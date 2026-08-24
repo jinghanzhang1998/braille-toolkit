@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use Braille Toolkit, please cite this release."
+title: "Braille Toolkit"
+type: software
+authors:
+  - family-names: "Zhang"
+    given-names: "Jinghan"
+repository-code: "https://github.com/jinghanzhang1998/braille-toolkit"
+url: "https://github.com/jinghanzhang1998/braille-toolkit"
+license: MIT
+version: "0.1.0"
+date-released: "2026-08-24"

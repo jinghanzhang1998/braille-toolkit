@@ -7,6 +7,7 @@ translation, synchronized Braille ASCII/Unicode/dot output, and fail-closed vali
 
 The toolkit was developed while building BrailleBench, but it is independent of the benchmark:
 it does not include benchmark data, model clients, evaluation results, or provider credentials.
+Version `0.1.0` is the first public release.
 
 ## Why this is more than a liblouis wrapper
 
@@ -225,6 +226,9 @@ src/braille_toolkit/
 tests/              unit and native integration tests
 examples/           minimal math and QA JSONL inputs
 METHODS.md          design rationale and optimization details
+LICENSE             MIT license
+CITATION.cff        machine-readable citation metadata
+RELEASE_NOTES.md    versioned release summary
 ```
 
 ## Limitations
@@ -238,8 +242,25 @@ METHODS.md          design rationale and optimization details
 - Translation behavior can vary with the liblouis version and table revision; record both in
   published datasets.
 
-## Citation and license
+## Citation
 
-Citation metadata will be added with the BrailleBench paper/repository record. A project-wide code
-license has not yet been selected; add one before making this toolkit public. Liblouis and its
-tables retain their own upstream licenses and are not bundled in this repository.
+Please cite the versioned repository release until the associated BrailleBench paper record is
+available:
+
+```bibtex
+@software{zhang2026brailletoolkit,
+  author    = {Jinghan Zhang},
+  title     = {Braille Toolkit},
+  year      = {2026},
+  version   = {0.1.0},
+  publisher = {GitHub},
+  url       = {https://github.com/jinghanzhang1998/braille-toolkit}
+}
+```
+
+GitHub-compatible metadata is provided in [CITATION.cff](CITATION.cff).
+
+## License
+
+Braille Toolkit is released under the [MIT License](LICENSE). Liblouis and its tables retain their
+own upstream licenses and are not bundled in this repository.

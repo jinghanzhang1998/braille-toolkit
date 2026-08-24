@@ -4,17 +4,31 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "braille-toolkit"
-version = "0.1.0rc1"
+version = "0.1.0"
 description = "Task-aware math and QA conversion to Unified English Braille"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.10,<3.14"
+authors = [
+  {name = "Jinghan Zhang"},
+]
+license = {file = "LICENSE"}
 keywords = ["braille", "UEB", "liblouis", "NLP", "evaluation"]
 classifiers = [
-  "Development Status :: 3 - Alpha",
+  "Development Status :: 4 - Beta",
+  "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
   "Topic :: Text Processing :: Linguistic",
 ]
+
+[project.urls]
+Homepage = "https://github.com/jinghanzhang1998/braille-toolkit"
+Repository = "https://github.com/jinghanzhang1998/braille-toolkit"
+Issues = "https://github.com/jinghanzhang1998/braille-toolkit/issues"
 
 [project.scripts]
 braille-toolkit = "braille_toolkit.cli:main"

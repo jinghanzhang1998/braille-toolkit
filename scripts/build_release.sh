@@ -19,8 +19,9 @@ mkdir -p "$OUT" "$PACKAGE/src" "$PACKAGE/tests" "$PACKAGE/examples" "$PACKAGE/sc
 cp "$ROOT/README.md" "$PACKAGE/README.md"
 cp "$ROOT/METHODS.md" "$PACKAGE/METHODS.md"
 cp "$ROOT/PROJECT_DESCRIPTION.md" "$PACKAGE/PROJECT_DESCRIPTION.md"
-cp "$ROOT/PUBLICATION_CHECKLIST.md" "$PACKAGE/PUBLICATION_CHECKLIST.md"
-cp "$ROOT/RELEASE_QA_2026-08-16.md" "$PACKAGE/RELEASE_QA_2026-08-16.md"
+cp "$ROOT/LICENSE" "$PACKAGE/LICENSE"
+cp "$ROOT/CITATION.cff" "$PACKAGE/CITATION.cff"
+cp "$ROOT/RELEASE_NOTES.md" "$PACKAGE/RELEASE_NOTES.md"
 cp "$ROOT/VERSION" "$PACKAGE/VERSION"
 cp "$ROOT/pyproject.toml" "$PACKAGE/pyproject.toml"
 cp "$ROOT/environment.yml" "$PACKAGE/environment.yml"
@@ -39,7 +40,7 @@ PYTHONPATH="$PACKAGE/src" python3 -m py_compile "$PACKAGE"/src/braille_toolkit/*
 PYTHONPATH="$PACKAGE/src" python3 -m unittest discover -s "$PACKAGE/tests" -v
 
 if grep -rniE \
-  '(jinghaz|jinghanz|/Users/|/home/|/scratch/|palmetto|clemson|profile_name|AKIA[0-9A-Z]{16}|827410396081)' \
+  '(/Users/|/home/|/scratch/|palmetto|clemson|profile_name|AKIA[0-9A-Z]{16}|827410396081)' \
   "$PACKAGE" --include='*.py' --include='*.md' --include='*.yml' --include='*.json'; then
   echo 'ERROR: public toolkit leak scan found a blocked pattern' >&2
   exit 1
@@ -113,6 +114,6 @@ PY
     braille_toolkit-*.whl > SHA256SUMS
 )
 
-printf '%s\n' 'Braille Toolkit release candidate built:'
+printf '%s\n' 'Braille Toolkit release built:'
 du -h "$TAR_PATH" "$ZIP_PATH" "$OUT"/braille_toolkit-*.whl
 cat "$OUT/SHA256SUMS"
